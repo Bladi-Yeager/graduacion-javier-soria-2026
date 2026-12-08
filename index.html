@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Graduación de Javier Soria Hinojosa</title>
+<meta name="claude:search" content="Invitación digital de graduación de la Promo para Javier Soria Hinojosa, con cuenta regresiva, confeti, botones para agendar, ver el mapa y compartir por WhatsApp. Diseño azul marino y dorado, estilo tarjeta elegante. También conocida como invitación de promoción o fiesta de graduación.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Playfair+Display:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* Subconjunto mínimo de clases estilo Bootstrap (grid, utilidades, botones) */
+*,*::before,*::after{box-sizing:border-box}
+.container{width:100%;max-width:640px;margin:0 auto;padding:0 14px}
+.row{display:flex;flex-wrap:wrap;margin:0 -6px}
+.row>*{padding:0 6px}
+.col-3{flex:0 0 25%;max-width:25%}
+.col-4{flex:0 0 33.333%;max-width:33.333%}
+.text-center{text-align:center}
+.d-flex{display:flex}.flex-wrap{flex-wrap:wrap}
+.justify-content-center{justify-content:center}
+.gap-2{gap:.5rem}.gap-3{gap:1rem}
+.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:1rem}.mb-4{margin-bottom:1.5rem}
+.my-4{margin-top:1.5rem;margin-bottom:1.5rem}
+.rounded-4{border-radius:1rem}
+.shadow{box-shadow:0 .5rem 1.4rem rgba(0,0,0,.35)}
+.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;font:700 .95rem/1 'Playfair Display',Georgia,serif;padding:.85rem 1.2rem;border-radius:999px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:var(--navy)}
+.btn-royal{background:var(--royal);color:#fff}
+.btn-outline{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+
+:root{
+  --navy:#0b1f4d;--royal:#1d4ed8;--gold:#e0a82e;--gold2:#ffd86b;--cream:#fffaf0;--ink:#14213d;--bg1:#13307a;--bg2:#050d26;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--cream:#fff6e0;--bg1:#0f2662;--bg2:#030816}}
+:root[data-theme="dark"]{--cream:#fff6e0;--bg1:#0f2662;--bg2:#030816}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;
+  background:radial-gradient(ellipse at 50% 0%,var(--bg1),var(--bg2) 75%) fixed;background-color:var(--bg2);padding:28px 0 40px;overflow-x:hidden}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:20}
+
+.card{position:relative;background:var(--cream);border-radius:1.4rem;padding:12px;opacity:0;transform:translateY(24px);animation:rise .9s .1s forwards}
+.card::before{content:"";position:absolute;inset:-4px;border-radius:1.6rem;background:linear-gradient(135deg,var(--gold2),var(--gold),var(--gold2));z-index:-1}
+.inner{border:3px solid var(--royal);border-radius:1rem;padding:26px 18px 24px;background:
+  radial-gradient(circle at 100% 100%,rgba(29,78,216,.10),transparent 45%),radial-gradient(circle at 0 0,rgba(224,168,46,.14),transparent 40%)}
+@keyframes rise{to{opacity:1;transform:none}}
+.cap{font-size:3.4rem;line-height:1;filter:drop-shadow(0 4px 8px rgba(11,31,77,.4));animation:float 3s ease-in-out infinite;display:inline-block}
+@keyframes float{50%{transform:translateY(-8px) rotate(-4deg)}}
+.quote{font-style:italic;font-weight:500;color:#33466f;font-size:1.05rem;max-width:30ch;margin:0 auto}
+.divider{height:3px;width:110px;margin:1rem auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.parents{font-family:'Playfair Display',Georgia,serif;font-weight:800;color:var(--navy);font-size:1.3rem;line-height:1.35}
+.msg{font-weight:500;margin:.8rem auto 0;max-width:36ch}
+.name{font-family:'Great Vibes','Brush Script MT',cursive;font-size:clamp(3rem,15vw,4.6rem);line-height:1;margin:.3rem 0;
+  background:linear-gradient(135deg,var(--navy),var(--royal) 50%,var(--navy));-webkit-background-clip:text;background-clip:text;color:transparent}
+.name .apellidos{
+  display:block;
+  margin-top:.35rem;
+  font:700 clamp(1.5rem,5vw,2.15rem)/1.25 'Playfair Display',Georgia,serif;
+  color:var(--navy);
+}
+.when .box{background:linear-gradient(160deg,var(--navy),var(--royal));color:#fff;border-radius:.9rem;padding:.7rem .2rem;text-align:center}
+.when .box b{display:block;font:800 1.9rem/1.1 'Playfair Display',Georgia,serif;color:var(--gold2)}
+.when .box span{font-size:.95rem;letter-spacing:.06em;text-transform:uppercase}
+.hour{font:800 1.5rem 'Playfair Display',Georgia,serif;color:var(--navy);margin:.9rem 0 .2rem}
+.place{font-weight:700;color:var(--navy)}
+.count{background:var(--navy);border-radius:1rem;padding:14px 6px;color:#fff}
+.count .t{font:800 1.7rem/1 'Playfair Display',Georgia,serif;color:var(--gold2);display:block}
+.count .l{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em}
+.count p{margin:0 0 .5rem;font-size:1rem;letter-spacing:.05em}
+.thanks{font-style:italic;font-weight:700;color:var(--navy);margin:0}
+.year{color:#5a6b92;letter-spacing:.2em;text-transform:uppercase;font-size:.9rem}
+.spark{position:fixed;width:6px;height:6px;border-radius:50%;background:var(--gold2);opacity:.7;animation:tw 3s infinite ease-in-out;z-index:0}
+@keyframes tw{50%{opacity:0;transform:scale(.3)}}
+@media (prefers-reduced-motion:reduce){.card,.cap,.spark{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<main class="container">
+  <section class="card shadow">
+    <div class="inner text-center">
+      <span class="cap" aria-hidden="true">🎓</span>
+      <p class="quote">Hemos luchado mucho para estudiar y graduarnos de la Promo, pero lo irónico de todo esto es que… hoy empieza la verdadera lucha.</p>
+      <div class="divider"></div>
+      <div class="parents">Saturnino Soria<br>Teodolinda Hinojosa</div>
+      <p class="msg">Saludan a Ud.(s) muy atte. y tienen el agrado de invitarle(s) a la recepción social que ofrecerán con motivo de festejar la Graduación de la Promo de su hijo:</p>
+      <h1 class="name">Javier <span class="apellidos">Soria Hinojosa</span></h1>
+      <div class="divider"></div>
+      <p class="mb-2">Que se efectuará el día</p>
+      <div class="row when mb-2">
+        <div class="col-4"><div class="box"><span>Miércoles</span></div></div>
+        <div class="col-4"><div class="box"><b>9</b></div></div>
+        <div class="col-4"><div class="box"><span>Diciembre</span></div></div>
+      </div>
+      <div class="hour">🕖 7:00 p.m.</div>
+      <p class="msg place">📍 En su domicilio ubicado en el Sindicato Chasquis, Kilómetro 11.</p>
+
+      <div class="count my-4">
+        <p id="cmsg">Faltan para el gran día</p>
+        <div class="row" id="cgrid">
+          <div class="col-3"><span class="t" id="d">0</span><span class="l">Días</span></div>
+          <div class="col-3"><span class="t" id="h">0</span><span class="l">Horas</span></div>
+          <div class="col-3"><span class="t" id="m">0</span><span class="l">Min</span></div>
+          <div class="col-3"><span class="t" id="s">0</span><span class="l">Seg</span></div>
+        </div>
+      </div>
+
+      <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+        <a class="btn btn-gold" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Graduaci%C3%B3n%20de%20Javier%20Soria%20Hinojosa&dates=20261209T190000/20261209T233000&location=Sindicato%20Chasquis%20Kil%C3%B3metro%2011&details=Recepci%C3%B3n%20social%20por%20la%20Graduaci%C3%B3n%20de%20la%20Promo">📅 Agendar</a>
+        <a class="btn btn-royal" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Sindicato%20Chasquis%20Kilometro%2011">🗺️ Ubicación</a>
+        <a class="btn btn-outline" id="wa" target="_blank" rel="noopener" href="#">💬 Compartir</a>
+      </div>
+      <div class="mb-3"><button class="btn btn-gold" id="party" type="button">🎉 ¡Celebrar!</button></div>
+
+      <p class="thanks">Agradecen su gentil asistencia</p>
+      <p class="year">Diciembre de 2026</p>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  // Destellos de fondo
+  for(var i=0;i<22;i++){var s=document.createElement('i');s.className='spark';
+    s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+    s.style.animationDelay=(Math.random()*3)+'s';s.style.animationDuration=(2+Math.random()*3)+'s';
+    document.body.appendChild(s);}
+
+  // Cuenta regresiva
+  var target=new Date(2026,11,9,19,0,0).getTime();
+  var el={d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+  var msg=document.getElementById('cmsg'),grid=document.getElementById('cgrid');
+  function tick(){
+    var diff=target-Date.now();
+    if(diff<=0){
+      var sameDay=new Date().toDateString()===new Date(target).toDateString();
+      msg.textContent=sameDay?'¡Hoy es el gran día! 🎓':'¡Gracias por acompañarnos! 🎓';
+      grid.style.display='none';return;
+    }
+    var sec=Math.floor(diff/1000);
+    el.d.textContent=Math.floor(sec/86400);
+    el.h.textContent=String(Math.floor(sec%86400/3600)).padStart(2,'0');
+    el.m.textContent=String(Math.floor(sec%3600/60)).padStart(2,'0');
+    el.s.textContent=String(sec%60).padStart(2,'0');
+  }
+  tick();setInterval(tick,1000);
+
+  // Compartir por WhatsApp
+  var url='';try{url=window.location.href}catch(e){}
+  var txt='🎓 Estás invitado a la graduación de Javier Soria Hinojosa. Miércoles 9 de diciembre, 7:00 p.m., Sindicato Chasquis Km 11. '+url;
+  document.getElementById('wa').href='https://wa.me/?text='+encodeURIComponent(txt);
+
+  // Confeti
+  var cv=document.getElementById('confetti'),cx=cv.getContext('2d'),parts=[],run=false;
+  var colors=['#ffd86b','#e0a82e','#1d4ed8','#ffffff','#5b8cff'];
+  function size(){cv.width=innerWidth;cv.height=innerHeight}
+  size();addEventListener('resize',size);
+  function burst(n){
+    for(var i=0;i<n;i++)parts.push({x:Math.random()*cv.width,y:-20-Math.random()*cv.height*.4,
+      w:6+Math.random()*6,h:8+Math.random()*8,vx:(Math.random()-.5)*2.5,vy:2+Math.random()*3.5,
+      r:Math.random()*6,vr:(Math.random()-.5)*.3,c:colors[i%colors.length]});
+    if(!run){run=true;requestAnimationFrame(loop)}
+  }
+  function loop(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    parts=parts.filter(function(p){return p.y<cv.height+30});
+    parts.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;
+      cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.w/2,-p.h/2,p.w,p.h);cx.restore()});
+    if(parts.length)requestAnimationFrame(loop);else run=false;
+  }
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce)setTimeout(function(){burst(140)},700);
+  document.getElementById('party').addEventListener('click',function(){burst(220)});
+})();
+</script>
+</body>
+</html>
